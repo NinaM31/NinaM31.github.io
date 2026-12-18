@@ -1,0 +1,54 @@
+
+[
+  {
+    "title": "Which LLM to Ask?",
+    "status": "Under review",
+    "venue": "Journal",
+    "description": "The growing diversity of large language models makes selecting the most suitable model for a given query increasingly challenging. This research investigates LLM selection by leveraging historical interactions to estimate model suitability without generating new responses from candidate models. Through a unified retrieval-based evaluation framework, the study examines how historical evidence can support effective model selection and provides empirical insights into the strengths and limitations of different retrieval strategies.",
+    "art": "ranks",
+    "links": []
+  },
+  {
+    "title": "A Survey of Arabic Text Diacritization",
+    "status": "Accepted",
+    "venue": "WSEAS Journal of Computers",
+    "description": "The absence of diacritics in written Arabic introduces ambiguity that affects language understanding and computational processing. This survey analyzes 36 references spanning rule-based, statistical, neural, Transformer-based, and hybrid approaches to automatic Arabic text diacritization. Across selected comparable evaluation settings, Transformer-based systems demonstrated relative error reductions of 20.21–58.74% in Diacritization Error Rate (DER) and 14.14–58.18% in Word Error Rate (WER) compared with pre-Transformer baselines. The analysis also identifies limitations in evaluation comparability and directions for future research.",
+    "art": "word",
+    "artText": "عَلِمَ",
+    "links": []
+  },
+  {
+    "title": "Feature-Enriched Ensembling for Arabic Politeness Detection",
+    "status": "Published",
+    "venue": "OSACT7 at LREC 2026",
+    "description": "Arabic politeness detection requires capturing linguistic and pragmatic cues beyond lexical meaning, particularly across dialects and under class imbalance. This work develops a feature-enriched classification system combining Arabic sentence embeddings with lexical, surface-level, and auxiliary signals for dialect, intent, and sarcasm. Weighted probability-level ensembling and class-specific decision thresholds improve classification performance over embedding-only baselines. The system achieved 0.87 macro-F1 and 93% accuracy on AdabEval 2026 Subtask A, ranking second in the shared task.",
+    "art": "speech",
+    "schema": {
+      "type": "ScholarlyArticle",
+      "url": "https://aclanthology.org/2026.osact-1.19/",
+      "isPartOf": "OSACT7 at LREC 2026"
+    },
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://aclanthology.org/2026.osact-1.19/"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/NinaM31/politeness-detection-arabic"
+      },
+      {
+        "label": "BibTeX",
+        "url": "https://aclanthology.org/2026.osact-1.19.bib"
+      }
+    ]
+  },
+  {
+    "title": "When “Forget” Is Not Enough",
+    "status": "Experimental study",
+    "venue": "LLM Evaluation and Robustness",
+    "description": "Conversational language models must suppress information that users revoke while preserving the remaining valid context. This study evaluates instructional in-context forgetting across three request formulations, four prompting conditions, and six base and instruction-tuned models. Explicit forgetting guidance increased Forget Accuracy from 16.28% under baseline prompting to 44.66% in the aggregated evaluation. A failure-mode analysis of 50,676 unsuccessful forgetting outputs further reveals persistent information leakage and substantial sensitivity to request wording, prompt design, and model type.",
+    "art": "dots",
+    "links": []
+  }
+]

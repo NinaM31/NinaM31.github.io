@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 110" fill="#942741" id="dark">
+  <style>:target { fill: #ffa1b5 }</style>
+  <defs>
+    <g id="row">
+      <circle cx="26" r="3.05" opacity="1.00" />
+      <circle cx="35" r="3.05" opacity="0.93" />
+      <circle cx="44" r="3.05" opacity="0.86" />
+      <circle cx="53" r="3.05" opacity="0.79" />
+      <circle cx="62" r="3.05" opacity="0.71" />
+      <circle cx="71" r="3.05" opacity="0.64" />
+      <circle cx="80" r="3.05" opacity="0.57" />
+      <circle cx="89" r="3.05" opacity="0.50" />
+      <circle cx="98" r="3.05" opacity="0.43" />
+      <circle cx="107" r="3.05" opacity="0.36" />
+      <circle cx="116" r="3.05" opacity="0.29" />
+      <circle cx="125" r="3.05" opacity="0.21" />
+      <circle cx="134" r="3.05" opacity="0.14" />
+    </g>
+    <g id="faded">
+      <circle cx="26" r="3.05" opacity="0.22" />
+      <circle cx="35" r="3.05" opacity="0.20" />
+      <circle cx="44" r="3.05" opacity="0.19" />
+      <circle cx="53" r="3.05" opacity="0.17" />
+      <circle cx="62" r="3.05" opacity="0.16" />
+      <circle cx="71" r="3.05" opacity="0.14" />
+      <circle cx="80" r="3.05" opacity="0.13" />
+      <circle cx="89" r="3.05" opacity="0.11" />
+      <circle cx="98" r="3.05" opacity="0.09" />
+      <circle cx="107" r="3.05" opacity="0.08" />
+      <circle cx="116" r="3.05" opacity="0.06" />
+      <circle cx="125" r="3.05" opacity="0.05" />
+      <circle cx="134" r="3.05" opacity="0.03" />
+    </g>
+  </defs>
+  <use href="#row" y="28"/>
+  <use href="#row" y="37"/>
+  <use href="#row" y="46"/>
+  <use href="#faded" y="55"/>
+  <use href="#row" y="64"/>
+  <use href="#row" y="73"/>
+  <use href="#row" y="82"/>
+</svg>

@@ -1,0 +1,36 @@
+
+[
+        {
+        "title": "ANERR · Arabic NLP resources",
+        "date": "2025–2026",
+        "url": "https://github.com/NinaM31/Awesome-Arabic-NLP-ANERR",
+        "description": "I built ANERR to make Arabic NLP research easier to navigate. It brings together 250+ papers, datasets, benchmarks, and tools, organized by research task to help researchers explore existing methods, compare resources, and identify relevant work.",
+        "art": "aneer.svg",
+        "links": []
+    },
+
+    {
+        "title": "DeepLearning-FromPaper",
+        "date": "2021–2022",
+        "url": "https://github.com/NinaM31/DeepLearning-FromPaper",
+        "description": "I started this project in 2021 to understand deep learning beyond the theory. I studied research papers and implemented their methods in PyTorch, covering generative adversarial networks, text recognition, Arabic diacritization, and image-to-image translation.",
+        "art": "deeplearning-frompaper.svg",
+        "links": []
+    },
+    {
+        "title": "Snake AI",
+        "date": "2021",
+        "url": "https://github.com/NinaM31/Snake-ai",
+        "description": "I built a Snake game to compare classical search algorithms with a neural network trained using a genetic algorithm. By evaluating A*, BFS, DFS, and the genetic approach under identical food-placement sequences, I examined how different strategies behave under the same conditions.",
+        "art": "snake-ai.svg",
+        "links": []
+    },
+    {
+        "title": "Arabic OCR training data",
+        "date": "2021",
+        "url": "https://github.com/NinaM31/Tutorial-TextRecognitionDataGenerator",
+        "description": "A tutorial on generating synthetic images of Arabic text for optical character recognition.",
+        "art": "arabic-ocr.svg",
+        "links": []
+    }
+]

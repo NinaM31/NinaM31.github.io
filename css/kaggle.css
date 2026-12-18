@@ -1,0 +1,209 @@
+/* Profile and medals */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin: 0 0 38px;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+.stats > div {
+  padding-left: 18%;
+  border-left: 1px solid var(--line);
+}
+.stats > div:first-child {
+  border: 0;
+  padding-left: 0;
+}
+.stats strong {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font: normal 2.15rem/1.1 var(--serif);
+  letter-spacing: -0.03em;
+  margin-bottom: 6px;
+}
+.stats i {
+  display: inline-block;
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  box-shadow:
+    inset 0 0 0 1px #0002,
+    inset 0 0 0 3px #ffffff65;
+}
+.silver {
+  background: linear-gradient(125deg, #788590, #e0e6ec, var(--metal) 70%);
+}
+.bronze {
+  background: linear-gradient(125deg, #c27846, #e7b18a, var(--bronze) 70%);
+}
+/* Notebook filters and rows */
+.list-foot,
+.table-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.table-label,
+.list-foot span,
+.caption {
+  font-size: 0.9rem;
+  color: var(--quiet);
+  font-variant-numeric: tabular-nums;
+}
+#filters {
+  display: flex;
+  gap: 22px;
+  border-bottom: 1px solid var(--line);
+  flex-wrap: wrap;
+}
+#filters button {
+  color: var(--muted);
+  font-size: 0.96rem;
+  padding: 6px 0 10px;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+}
+#filters button[aria-pressed='true'] {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+.table-label {
+  padding: 22px 0 6px;
+  font-size: 0.82rem;
+}
+#notebooks {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+#notebooks li {
+  position: relative;
+  border-bottom: 1px solid var(--light);
+  display: grid;
+  gap: 20px;
+  grid-template-columns: 1fr 125px 40px;
+  color: var(--ink);
+  font-size: 1rem;
+  align-items: center;
+  min-height: 51px;
+  padding: 9px 0;
+}
+#notebooks a {
+  color: inherit;
+}
+#notebooks a:hover {
+  color: var(--accent);
+}
+/* Keep the whole notebook row clickable. */
+#notebooks a::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+.votes {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  color: var(--muted);
+  font-size: 0.94rem;
+}
+/* A native progress element takes its value directly from the notebook data. */
+#notebooks progress {
+  appearance: none;
+  width: 100%;
+  height: 4px;
+  background: var(--light);
+  border: 0;
+  border-radius: 4px;
+  overflow: hidden;
+  color: var(--accent);
+}
+#notebooks progress::-webkit-progress-bar {
+  background: var(--light);
+}
+#notebooks progress::-webkit-progress-value {
+  background: var(--accent);
+  opacity: 0.77;
+  border-radius: 4px;
+}
+#notebooks progress::-moz-progress-bar {
+  background: var(--accent);
+  opacity: 0.77;
+  border-radius: 4px;
+}
+.list-foot {
+  font-size: 0.95rem;
+  padding: 19px 0 0;
+}
+.caption {
+  margin-top: 15px;
+  font-size: 0.8125rem;
+}
+.stat-icon {
+  width: 18px;
+  height: 18px;
+  stroke-width: 1.9;
+  vertical-align: -2px;
+  margin-right: 6px;
+  color: var(--accent);
+}
+
+.stats strong {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+@media (max-width: 730px) {
+  .stats {
+    font-size: 0.82rem;
+    margin-bottom: 18px;
+  }
+  .stats > div {
+    padding-left: 10%;
+  }
+  .stats strong {
+    font-size: 1.72rem;
+    gap: 5px;
+  }
+  .stats i {
+    width: 14px;
+    height: 14px;
+  }
+  #notebooks li {
+    grid-template-columns: 1fr 64px 32px;
+    gap: 10px;
+  }
+}
+@media (max-width: 520px) {
+  .stats {
+    grid-template-columns: 1fr 1fr;
+    gap: 18px 5px;
+    margin-bottom: 24px;
+    font-size: 0.9rem;
+  }
+  .stats > div:nth-child(odd) {
+    padding: 0;
+    border-left: none;
+  }
+  #filters {
+    gap: 15px;
+  }
+  #filters button {
+    font-size: 0.9rem;
+  }
+  #notebooks li {
+    grid-template-columns: 1fr 40px;
+  }
+  #notebooks progress {
+    display: none;
+  }
+}
+@media (max-width: 380px) {
+  #filters {
+    gap: 10px;
+  }
+  #filters button {
+    font-size: 0.845rem;
+  }
+}

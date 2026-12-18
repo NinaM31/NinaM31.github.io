@@ -1,0 +1,16 @@
+
+[
+    {
+        "role": "Reviewer",
+        "event": "LUHME 2026",
+        "date": "2026-08",
+        "dateLabel": "Jul – Aug 2026",
+        "description": "Served as a reviewer for the 3rd Workshop on Language Understanding in the Human-Machine Era (LUHME 2026), co-located with EMNLP 2026, providing peer reviews for two research manuscripts.",
+        "links": [
+            {
+                "label": "Workshop website",
+                "url": "https://luhme.up.pt/"
+            }
+        ]
+    }
+]

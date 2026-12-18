@@ -1,0 +1,44 @@
+
+[
+  {
+    "title": "Machine Learning Models in Arabic",
+    "date": "2025-11",
+    "description": "Contributed a convolutional neural network for Arabic handwritten digit recognition and machine learning implementation notebooks to an open-source educational repository.",
+    "links": [
+      {
+        "label": "#27",
+        "url": "https://github.com/RiadKatby/machine-learning-models/pull/27"
+      },
+      {
+        "label": "#26",
+        "url": "https://github.com/RiadKatby/machine-learning-models/pull/26"
+      }
+    ]
+  },
+  {
+    "title": "EasyOCR",
+    "date": "2021-08",
+    "description": "Resolved Arabic text encoding issues in EasyOCR by introducing explicit UTF-8 handling for training configurations, logging, and custom recognition-model loading. Also corrected a broken link in the training documentation.",
+    "links": [
+      {
+        "label": "#526",
+        "url": "https://github.com/JaidedAI/EasyOCR/pull/526"
+      },
+      {
+        "label": "#511",
+        "url": "https://github.com/JaidedAI/EasyOCR/pull/511"
+      }
+    ]
+  },
+  {
+    "title": "Udacity · Deep Learning with PyTorch",
+    "date": "2021-06",
+    "description": "Fixed a notebook syntax issue in Udacity's PyTorch deep learning exercises, improving the reliability of the learning materials.",
+    "links": [
+      {
+        "label": "#323",
+        "url": "https://github.com/udacity/deep-learning-v2-pytorch/pull/323"
+      }
+    ]
+  }
+]

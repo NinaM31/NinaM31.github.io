@@ -1,0 +1,165 @@
+/* Header and navigation */
+.skip {
+  position: absolute;
+  left: -100vw;
+  background: var(--bg);
+  z-index: 8;
+}
+.skip:focus {
+  left: 5vw;
+  top: 8px;
+  padding: 6px;
+}
+header,
+nav,
+.foot-main {
+  display: flex;
+  align-items: center;
+}
+header {
+  height: 86px;
+  position: relative;
+  border-bottom: 1px solid var(--line);
+  z-index: 2;
+}
+.logo {
+  display: flex;
+  align-items: baseline;
+  font: bold italic 2.25rem var(--serif);
+  letter-spacing: -0.09em;
+}
+.logo span {
+  color: var(--accent);
+}
+.logo,
+nav a,
+#theme,
+#menu {
+  color: var(--ink);
+}
+.logo:hover {
+  text-decoration: none;
+}
+nav {
+  gap: 27px;
+  margin-left: auto;
+  font-size: 0.9375rem;
+}
+#theme,
+#menu {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+}
+#theme {
+  margin: 0 -8px 0 16px;
+}
+#menu {
+  display: none;
+}
+#theme:hover,
+#menu:hover {
+  background: var(--tint);
+  color: var(--accent);
+}
+#theme[aria-pressed='true'] .i-moon,
+#theme[aria-pressed='false'] .i-sun,
+#menu[aria-expanded='false'] .i-close,
+#menu[aria-expanded='true'] .i-menu {
+  display: none;
+}
+/* Footer */
+.foot-main {
+  padding: 26px 0;
+  font-size: 0.92rem;
+  gap: 18px;
+  color: var(--quiet);
+}
+.foot-main span {
+  margin-right: auto;
+}
+footer {
+  padding-bottom: 12px;
+}
+#visits {
+  display: flex;
+  gap: 9px 22px;
+  font-size: 0.87rem;
+  color: var(--quiet);
+  flex-wrap: wrap;
+  padding: 0 0 15px;
+}
+#visits .measurement {
+  font-size: 0.81rem;
+}
+@media (max-width: 850px) {
+  nav {
+    gap: 17px;
+    font-size: 0.9rem;
+  }
+}
+@media (max-width: 730px) {
+  header {
+    height: 67px;
+  }
+  #menu {
+    display: grid;
+    margin-right: -8px;
+  }
+  #theme {
+    margin: 0 6px 0 auto;
+  }
+  nav {
+    position: absolute;
+    inset: 100% 0 auto;
+    margin: 0;
+    display: none;
+    padding: 14px 0 22px;
+    background: var(--bg);
+    border-bottom: 1px solid var(--line);
+    font-size: 1.08rem;
+  }
+  nav.open {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+  }
+  nav a {
+    padding: 10px;
+  }
+  .foot-main {
+    flex-wrap: wrap;
+    font-size: 0.87rem;
+  }
+}
+@media (max-width: 520px) {
+  .foot-main span {
+    width: 100%;
+  }
+}
+/* Leave links usable if the enhancement scripts do not run. */
+html:not(.interactive) :is(#menu, #theme, #pixel-friend, #print) {
+  display: none;
+}
+
+@media (max-width: 730px) {
+  html:not(.interactive) header {
+    height: auto;
+    flex-wrap: wrap;
+    padding: 8px 0;
+  }
+  html:not(.interactive) nav {
+    display: flex;
+    position: static;
+    flex-wrap: wrap;
+    padding: 10px 0;
+    gap: 5px 15px;
+    font-size: 0.91rem;
+    border: 0;
+  }
+  html:not(.interactive) nav a {
+    padding: 0;
+  }
+}

@@ -1,0 +1,48 @@
+
+{
+  "name": "Nina Almaamary",
+  "arabicName": "نينا المعمري",
+
+
+
+
+
+
+
+
+
+"bio": [
+  "I'm an MSc student in Artificial Intelligence at King Saud University, with experience spanning natural language processing, information retrieval, and computer vision. My work combines experimental research with the design, implementation, and evaluation of machine learning systems.",
+
+  "My research includes retrieval-based methods for query-aware LLM selection evaluated in the NIST TREC Million LLMs Track, a large-scale empirical study of in-context forgetting across six language models, and a feature-enriched Arabic politeness classification system. My work also includes a comprehensive survey of Arabic text diacritization.",
+
+  "Through international research competitions, including TREC, AdabEval, and AISA, I have developed and evaluated systems against established benchmarks, including a modular Arabic function-calling architecture with function-specific model routing. Beyond academic research, I fine-tune models, implement methods from research papers, and contribute to open-source software."
+]
+
+
+
+
+
+
+,
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/NinaM31",
+      "icon": "github",
+      "iconType": "lucide"
+    },
+    {
+      "label": "Kaggle",
+      "url": "https://www.kaggle.com/ninamaamary",
+      "icon": "kaggle",
+      "iconType": "kaggle"
+    },
+    {
+      "label": "ACL Anthology",
+      "url": "https://aclanthology.org/people/nina-andriyanova-almaamary/",
+      "icon": "book-open",
+      "iconType": "lucide"
+    }
+  ]
+}

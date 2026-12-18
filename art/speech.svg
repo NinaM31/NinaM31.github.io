@@ -1,0 +1,13 @@
+<svg viewBox="0 0 160 110" id="dark" xmlns="http://www.w3.org/2000/svg" color="#942741" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <style>:target { color: #ffa1b5 }</style>
+  <g stroke-width="1.45">
+    <path d="M59 56Q52 85 102 83l16 10-1-14Q130 73 128 58Q127 45 111 40" />
+    <path d="M29 42Q29 18 70 18Q111 18 111 42Q111 66 68 66L42 78L45 62Q29 56 29 42Z" />
+    <path d="M48 42q7-18 11 0t11 0 11 0 11 0" />
+    <g fill="currentColor" stroke="none">
+      <circle cx="85" cy="73" r="2" />
+      <circle cx="95" cy="73" r="2" />
+      <circle cx="105" cy="73" r="2" />
+    </g>
+  </g>
+</svg>

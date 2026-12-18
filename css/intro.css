@@ -1,0 +1,186 @@
+
+/* Introduction */
+
+.intro {
+  display: grid;
+  grid-template-columns: 58% 42%;
+  align-items: center;
+  padding: 68px 0 74px;
+}
+
+.intro .bio {
+  grid-column: 1;
+  grid-row: 1;
+  min-width: 0;
+}
+
+/* Decorative mathematical artwork */
+
+.intro::after {
+  content: "";
+  display: block;
+  grid-column: 2;
+  grid-row: 1;
+  width: 96%;
+  max-width: 440px;
+  aspect-ratio: 1;
+  justify-self: end;
+  background: url("../art/ring.svg") center / contain no-repeat;
+  pointer-events: none;
+}
+
+.dark .intro::after {
+  background-image: url("../art/ring.svg#dark");
+}
+
+/* Arabic name */
+
+.arabic {
+  color: var(--accent);
+  width: max-content;
+  max-width: 100%;
+  font: 1.85rem/1.5 "Times New Roman", serif;
+  margin: 6px 0 23px;
+}
+
+/* Biography */
+
+
+.intro p {
+  font-size: 1.125rem;
+  line-height: 1.65;
+  max-width: 100%;
+  text-align: justify;
+  text-align-last: left;
+  hyphens: auto;
+}
+
+
+.intro p + p {
+  margin-top: 14px;
+}
+
+.intro strong {
+  font-weight: 500;
+}
+
+/* Profile links */
+
+.intro .links {
+  margin-top: 26px;
+  font-size: 0.97rem;
+  gap: 13px 24px;
+}
+
+/* Responsive layout */
+
+@media (max-width: 850px) {
+  .intro .links {
+    gap: 12px 16px;
+    font-size: 0.91rem;
+  }
+}
+
+@media (max-width: 730px) {
+  .intro {
+    display: block;
+    padding: 44px 0 43px;
+  }
+
+  .intro::after {
+    width: min(45%, 180px);
+    margin: 28px auto 0;
+  }
+
+  .intro p {
+    text-align: left;
+    hyphens: none;
+  }
+
+  .intro .links {
+    margin-top: 23px;
+    gap: 13px 17px;
+  }
+
+  .intro .links a {
+    gap: 5px;
+  }
+
+  .intro .icon {
+    width: 17px;
+    height: 17px;
+  }
+
+  .arabic {
+    font-size: 1.45rem;
+    margin-bottom: clamp(25px, 6vw, 40px);
+  }
+}
+
+@media (max-width: 520px) {
+  .intro .links {
+    gap: 10px 13px;
+  }
+}
+
+@media (max-width: 380px) {
+  .intro .links {
+    font-size: 0.875rem;
+  }
+
+  .intro .icon {
+    display: none;
+  }
+}
+
+@media (max-width: 340px) {
+  .intro .links {
+    gap: 10px;
+  }
+}
+
+/* Slightly smaller introduction typography */
+
+.intro h1 {
+  font-size: clamp(3rem, 5vw, 4.35rem);
+}
+
+.intro .arabic {
+  font-size: 1.65rem;
+}
+
+.intro p {
+  font-size: 1.04rem;
+  line-height: 1.62;
+}
+
+.intro .links {
+  font-size: 0.91rem;
+}
+
+/* Slightly smaller artwork */
+
+.intro::after {
+  width: 85%;
+  max-width: 380px;
+}
+
+/* Mobile adjustments */
+
+@media (max-width: 730px) {
+  .intro h1 {
+    font-size: clamp(2.65rem, 9vw, 3.4rem);
+  }
+
+  .intro .arabic {
+    font-size: 1.35rem;
+  }
+
+  .intro p {
+    font-size: 0.98rem;
+  }
+
+  .intro::after {
+    width: min(40%, 160px);
+  }
+}

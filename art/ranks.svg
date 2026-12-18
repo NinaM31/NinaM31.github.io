@@ -1,0 +1,45 @@
+<svg viewBox="0 0 160 110" id="dark" xmlns="http://www.w3.org/2000/svg" color="#942741" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <style>:target { color: #ffa1b5 }</style>
+  <g>
+    <path d="M30 22 C80 22 80 61 130 61" stroke-width="1.45" />
+    <g fill="currentColor">
+      <circle cx="30" cy="22" r="2.75" />
+      <circle cx="130" cy="61" r="2.75" />
+    </g>
+  </g>
+  <g>
+    <path d="M30 35 C80 35 80 35 130 35" stroke-width="1.45" />
+    <g fill="currentColor">
+      <circle cx="30" cy="35" r="2.75" />
+      <circle cx="130" cy="35" r="2.75" />
+    </g>
+  </g>
+  <g>
+    <path d="M30 48 C80 48 80 87 130 87" stroke-width="1.45" />
+    <g fill="currentColor">
+      <circle cx="30" cy="48" r="2.75" />
+      <circle cx="130" cy="87" r="2.75" />
+    </g>
+  </g>
+  <g>
+    <path d="M30 61 C80 61 80 22 130 22" stroke-width="1.45" />
+    <g fill="currentColor">
+      <circle cx="30" cy="61" r="2.75" />
+      <circle cx="130" cy="22" r="2.75" />
+    </g>
+  </g>
+  <g>
+    <path d="M30 74 C80 74 80 48 130 48" stroke-width="1.45" />
+    <g fill="currentColor">
+      <circle cx="30" cy="74" r="2.75" />
+      <circle cx="130" cy="48" r="2.75" />
+    </g>
+  </g>
+  <g>
+    <path d="M30 87 C80 87 80 74 130 74" stroke-width="1.45" />
+    <g fill="currentColor">
+      <circle cx="30" cy="87" r="2.75" />
+      <circle cx="130" cy="74" r="2.75" />
+    </g>
+  </g>
+</svg>

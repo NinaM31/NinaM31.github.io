@@ -1,0 +1,51 @@
+
+[
+  {
+    "title": "Nina at Name That LLM",
+    "meta": "Kaggle · In progress",
+    "date": "2027-01-13",
+    "description": "Participating in a language model attribution challenge involving 18 candidate LLMs. The task investigates whether linguistic and stylistic patterns in generated text can reveal the underlying model, even when different models produce similar responses.",
+    "links": [
+      {
+        "label": "Leaderboard",
+        "url": "https://www.kaggle.com/competitions/name-that-llm/leaderboard"
+      }
+    ]
+  },
+  {
+    "title": "KSU-MLLM at TREC Million LLMs",
+    "meta": "NIST · TREC 2026",
+    "date": "2026-09-21",
+    "description": "Investigated unsupervised, LLM ranking using historical interactions. Developed five retrieval-based runs exploring profile-based, response-based, and hierarchical representations, alongside rank aggregation strategies for combining complementary evidence. The approaches were evaluated on NIST's official TREC 2026 benchmark, with response-based retrieval achieving 0.4039 nDCG@10 across 49 evaluated topics.",
+    "links": [
+      {
+        "label": "Track overview",
+        "url": "https://trec-mllm.github.io/"
+      }
+    ]
+  },
+  {
+    "title": "MOSKA-NLP at AdabEval",
+    "meta": "OSACT7 · LREC 2026",
+    "date": "2026-02-11",
+    "description": "Developed a feature-enriched ensemble for Arabic politeness detection, evaluating multiple sentence embedding models and integrating lexical, stylistic, and pragmatic features. Combined predictions using weighted probability ensembling and class-specific thresholds to address severe class imbalance. Feature enrichment improved performance over embedding-only baselines, achieving 0.87 macro-F1 and 93% accuracy on the official evaluation.",
+    "links": [
+      {
+        "label": "Official Rankings",
+        "url": "https://aclanthology.org/2026.osact-1.17.pdf#page=4"
+      }
+    ]
+  },
+  {
+    "title": "MOSKA-LLM at AISA Arabic Function Calling",
+    "meta": "AISA-ArabicFC · ArabicNLP 2026",
+    "date": "2026-07-30",
+    "description": "Developed a modular Arabic function-calling architecture that separates function selection from schema-constrained argument generation. Fine-tuned MARBERTv2 for function selection and evaluated five generative models, investigating their complementary strengths through function-specific routing and error analysis. The system achieved 96.89% function accuracy and 81.75% argument exact match, with an overall score of 0.8780 on the official test set.",
+    "links": [
+      {
+        "label": "Official Rankings",
+        "url": "https://aclanthology.org/2026.arabicnlp-sharedtasks.198.pdf#page=7"
+      }
+    ]
+  }
+]
