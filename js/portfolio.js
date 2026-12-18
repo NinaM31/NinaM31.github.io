@@ -178,7 +178,6 @@ async function initPortfolio() {
     ["Projects", renderProjects],
     ["Profile", renderProfile],
     ["Open source", renderOpenSource],
-    ["Writing", renderWriting],
     ["Academic service", renderService]
   ];
 
