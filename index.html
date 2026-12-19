@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-content-rendered="static">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -140,7 +140,12 @@
     <main id="main">
       <!-- Introduction -->
       <section class="intro" id="about">
-        <div class="bio" id="profile"></div>
+        <div class="bio" id="profile"><h1>Nina Almaamary</h1>
+          <div class="arabic" dir="rtl" lang="ar">نينا المعمري</div>
+          <p>I'm an MSc student in Artificial Intelligence at King Saud University, with experience spanning natural language processing, information retrieval, and computer vision. My work combines experimental research with the design, implementation, and evaluation of machine learning systems.</p>
+          <p>My research includes retrieval-based methods for query-aware LLM selection evaluated in the NIST TREC Million LLMs Track, a large-scale empirical study of in-context forgetting across six language models, and a feature-enriched Arabic politeness classification system. My work also includes a comprehensive survey of Arabic text diacritization.</p>
+          <p>Through international research competitions, including TREC, AdabEval, and AISA, I have developed and evaluated systems against established benchmarks, including a modular Arabic function-calling architecture with function-specific model routing. Beyond academic research, I fine-tune models, implement methods from research papers, and contribute to open-source software.</p>
+          <div class="links"><a href="https://github.com/NinaM31"><i data-lucide="github" class="icon" aria-hidden="true"></i>GitHub</a><a href="https://www.kaggle.com/ninamaamary"><span class="icon kaggle-icon" aria-hidden="true">K</span>Kaggle</a><a href="https://aclanthology.org/people/nina-andriyanova-almaamary/"><i data-lucide="book-open" class="icon" aria-hidden="true"></i>ACL Anthology</a></div></div>
       </section>
 
       <!-- Research -->
@@ -148,7 +153,10 @@
         <div class="section-head" id="publications">
           <h2>Research</h2>
         </div>
-        <div id="research-list"></div>
+        <div id="research-list"><article class="paper"><div class="artbox ranks" aria-hidden="true"></div><div><div class="eyebrow">Under review · Journal</div><h3>Which LLM to Ask?</h3><p>The growing diversity of large language models makes selecting the most suitable model for a given query increasingly challenging. This research investigates LLM selection by leveraging historical interactions to estimate model suitability without generating new responses from candidate models. Through a unified retrieval-based evaluation framework, the study examines how historical evidence can support effective model selection and provides empirical insights into the strengths and limitations of different retrieval strategies.</p></div></article>
+        <article class="paper"><div class="artbox word" aria-hidden="true"><span lang="ar" dir="rtl">عَلِمَ</span></div><div><div class="eyebrow">Accepted · WSEAS Journal of Computers</div><h3>A Survey of Arabic Text Diacritization</h3><p>The absence of diacritics in written Arabic introduces ambiguity that affects language understanding and computational processing. This survey analyzes 36 references spanning rule-based, statistical, neural, Transformer-based, and hybrid approaches to automatic Arabic text diacritization. Across selected comparable evaluation settings, Transformer-based systems demonstrated relative error reductions of 20.21–58.74% in Diacritization Error Rate (DER) and 14.14–58.18% in Word Error Rate (WER) compared with pre-Transformer baselines. The analysis also identifies limitations in evaluation comparability and directions for future research.</p></div></article>
+        <article class="paper"><div class="artbox speech" aria-hidden="true"></div><div><div class="eyebrow">Published · OSACT7 at LREC 2026</div><h3>Feature-Enriched Ensembling for Arabic Politeness Detection</h3><p>Arabic politeness detection requires capturing linguistic and pragmatic cues beyond lexical meaning, particularly across dialects and under class imbalance. This work develops a feature-enriched classification system combining Arabic sentence embeddings with lexical, surface-level, and auxiliary signals for dialect, intent, and sarcasm. Weighted probability-level ensembling and class-specific decision thresholds improve classification performance over embedding-only baselines. The system achieved 0.87 macro-F1 and 93% accuracy on AdabEval 2026 Subtask A, ranking second in the shared task.</p><div class="links" role="group" aria-label="Feature-Enriched Ensembling for Arabic Politeness Detection"><a href="https://aclanthology.org/2026.osact-1.19/">Paper</a><a href="https://github.com/NinaM31/politeness-detection-arabic">Code</a><a href="https://aclanthology.org/2026.osact-1.19.bib">BibTeX</a></div></div></article>
+        <article class="paper"><div class="artbox dots" aria-hidden="true"></div><div><div class="eyebrow">Experimental study · LLM Evaluation and Robustness</div><h3>When “Forget” Is Not Enough</h3><p>Conversational language models must suppress information that users revoke while preserving the remaining valid context. This study evaluates instructional in-context forgetting across three request formulations, four prompting conditions, and six base and instruction-tuned models. Explicit forgetting guidance increased Forget Accuracy from 16.28% under baseline prompting to 44.66% in the aggregated evaluation. A failure-mode analysis of 50,676 unsuccessful forgetting outputs further reveals persistent information leakage and substantial sensitivity to request wording, prompt design, and model type.</p></div></article></div>
       </section>
 
       <!-- Research competitions -->
@@ -156,7 +164,9 @@
         <div class="section-head">
           <h2>Research competitions</h2>
         </div>
-        <div id="competitions-list" class="competitions-grid"></div>
+        <div id="competitions-list" class="competitions-grid"><article class="task"><div class="eyebrow">September 2026 · NIST · TREC 2026</div><h3><i class="bi bi-trophy-fill competition-trophy" aria-hidden="true"></i>KSU-MLLM at TREC Million LLMs</h3><p>Investigated unsupervised, LLM ranking using historical interactions. Developed five retrieval-based runs exploring profile-based, response-based, and hierarchical representations, alongside rank aggregation strategies for combining complementary evidence. The approaches were evaluated on NIST&#x27;s official TREC 2026 benchmark, with response-based retrieval achieving 0.4039 nDCG@10 across 49 evaluated topics.</p><div class="links" role="group" aria-label="KSU-MLLM at TREC Million LLMs"><a href="https://trec-mllm.github.io/">Track overview</a></div></article>
+        <article class="task"><div class="eyebrow">February 2026 · OSACT7 · LREC 2026</div><h3><i class="bi bi-trophy-fill competition-trophy" aria-hidden="true"></i>MOSKA-NLP at AdabEval</h3><p>Developed a feature-enriched ensemble for Arabic politeness detection, evaluating multiple sentence embedding models and integrating lexical, stylistic, and pragmatic features. Combined predictions using weighted probability ensembling and class-specific thresholds to address severe class imbalance. Feature enrichment improved performance over embedding-only baselines, achieving 0.87 macro-F1 and 93% accuracy on the official evaluation.</p><div class="links" role="group" aria-label="MOSKA-NLP at AdabEval"><a href="https://aclanthology.org/2026.osact-1.17.pdf#page=4">Official Rankings</a></div></article>
+        <article class="task"><div class="eyebrow">July 2026 · AISA-ArabicFC · ArabicNLP 2026</div><h3><i class="bi bi-trophy-fill competition-trophy" aria-hidden="true"></i>MOSKA-LLM at AISA Arabic Function Calling</h3><p>Developed a modular Arabic function-calling architecture that separates function selection from schema-constrained argument generation. Fine-tuned MARBERTv2 for function selection and evaluated five generative models, investigating their complementary strengths through function-specific routing and error analysis. The system achieved 96.89% function accuracy and 81.75% argument exact match, with an overall score of 0.8780 on the official test set.</p><div class="links" role="group" aria-label="MOSKA-LLM at AISA Arabic Function Calling"><a href="https://aclanthology.org/2026.arabicnlp-sharedtasks.198.pdf#page=7">Official Rankings</a></div></article></div>
       </section>
 
       <!-- Academic service -->
@@ -164,7 +174,7 @@
         <div class="section-head">
           <h2>Academic service</h2>
         </div>
-        <div id="service-list"></div>
+        <div id="service-list"><article class="merge"><i data-lucide="book-open-check" class="icon" aria-hidden="true"></i><div><h3>Reviewer — LUHME 2026</h3><p>Served as a reviewer for the 3rd Workshop on Language Understanding in the Human-Machine Era (LUHME 2026), co-located with EMNLP 2026, providing peer reviews for two research manuscripts.</p><div class="links" role="group" aria-label="LUHME 2026"><a href="https://luhme.up.pt/">Workshop website</a></div></div><time datetime="2026-08">Jul – Aug 2026</time></article></div>
       </section>
 
       <!-- Kaggle -->
@@ -173,7 +183,7 @@
           <h2>Kaggle notebooks</h2>
           <a href="https://www.kaggle.com/ninamaamary">Kaggle profile</a>
         </div>
-        <div id="kaggle-summary"></div>
+        <div id="kaggle-summary"><p class="byline"><strong>Notebooks Expert</strong> · 20 notebooks · 3 datasets · 1 model</p><div class="stats"><div><strong><i data-lucide="git-fork" class="stat-icon" aria-hidden="true"></i>1,018 </strong> Forks</div><div><strong><i data-lucide="thumbs-up" class="stat-icon" aria-hidden="true"></i>863 </strong> Upvotes</div><div><strong><i class="silver"></i>2 </strong> Silver medals</div><div><strong><i class="bronze"></i>16 </strong> Bronze medals</div></div></div>
         <div id="filters" role="group" aria-label="Filter Kaggle notebooks" hidden>
           <button aria-pressed="true" data-category="All">All</button>
           <button aria-pressed="false" data-category="Language">Language</button>
@@ -184,12 +194,31 @@
           <span>Notebook</span>
           <span>Upvotes</span>
         </div>
-        <ol id="notebooks"></ol>
+        <ol id="notebooks"><li data-topic="Vision"><a href="https://www.kaggle.com/code/ninamaamary/captcha-recognition-crnn">CAPTCHA recognition with a CRNN</a><progress aria-hidden="true" value="150" max="150"></progress><span class="votes">150</span></li>
+          <li data-topic="Vision"><a href="https://www.kaggle.com/code/ninamaamary/selfie2anime-cyclegan-pytorch">Selfie2Anime with CycleGAN in PyTorch</a><progress aria-hidden="true" value="136" max="150"></progress><span class="votes">136</span></li>
+          <li data-topic="Machine learning"><a href="https://www.kaggle.com/code/ninamaamary/neural-network-tps-05-2022">Neural network for the May 2022 Tabular Playground</a><progress aria-hidden="true" value="58" max="150"></progress><span class="votes">58</span></li>
+          <li data-topic="Language"><a href="https://www.kaggle.com/code/ninamaamary/aimo-ez-start-qwen1-5b-zero-shot-cot">AIMO with Qwen 1.5B and zero-shot chain of thought</a><progress aria-hidden="true" value="54" max="150"></progress><span class="votes">54</span></li>
+          <li data-topic="Vision"><a href="https://www.kaggle.com/code/ninamaamary/dcgan-pytorch-anime">DCGAN in PyTorch · Anime</a><progress aria-hidden="true" value="53" max="150"></progress><span class="votes">53</span></li>
+          <li data-topic="Vision"><a href="https://www.kaggle.com/code/ninamaamary/dcgan-pytorch-art">DCGAN in PyTorch · Art</a><progress aria-hidden="true" value="47" max="150"></progress><span class="votes">47</span></li>
+          <li data-topic="Vision"><a href="https://www.kaggle.com/code/ninamaamary/rt-detr-vs-yolov11-vs-yolov12">RT-DETR vs. YOLOv11 vs. YOLOv12</a><progress aria-hidden="true" value="45" max="150"></progress><span class="votes">45</span></li>
+          <li data-topic="Vision"><a href="https://www.kaggle.com/code/ninamaamary/cyclegan-pytorch-art">CycleGAN in PyTorch · Art</a><progress aria-hidden="true" value="44" max="150"></progress><span class="votes">44</span></li>
+          <li data-topic="Vision"><a href="https://www.kaggle.com/code/ninamaamary/yolov11-vs-yolov12-comparative-analysis">YOLOv11 vs. YOLOv12</a><progress aria-hidden="true" value="40" max="150"></progress><span class="votes">40</span></li>
+          <li data-topic="Language"><a href="https://www.kaggle.com/code/ninamaamary/symptom-to-disease-hands-on-llms">Symptom-to-disease prediction with LLMs</a><progress aria-hidden="true" value="29" max="150"></progress><span class="votes">29</span></li>
+          <li data-topic="Vision"><a href="https://www.kaggle.com/code/ninamaamary/arabic-handwritten-digits-recognizer">Arabic handwritten digit recognition</a><progress aria-hidden="true" value="25" max="150"></progress><span class="votes">25</span></li>
+          <li data-topic="Language"><a href="https://www.kaggle.com/code/ninamaamary/qwen3-14b-zero-shot-cot-self-consistency">Qwen3 14B with zero-shot reasoning and self-consistency</a><progress aria-hidden="true" value="24" max="150"></progress><span class="votes">24</span></li>
+          <li data-topic="Machine learning"><a href="https://www.kaggle.com/code/ninamaamary/perceptron-arabic">The perceptron · Arabic tutorial</a><progress aria-hidden="true" value="23" max="150"></progress><span class="votes">23</span></li>
+          <li data-topic="Language"><a href="https://www.kaggle.com/code/ninamaamary/climate-posts-text-clustering-topic-modeling">Clustering and topic modeling for climate posts</a><progress aria-hidden="true" value="21" max="150"></progress><span class="votes">21</span></li>
+          <li data-topic="Machine learning"><a href="https://www.kaggle.com/code/ninamaamary/knn-arabic-iris">K-nearest neighbors on Iris · Arabic tutorial</a><progress aria-hidden="true" value="21" max="150"></progress><span class="votes">21</span></li>
+          <li data-topic="Machine learning"><a href="https://www.kaggle.com/code/ninamaamary/tabnet-approach-semi-supervised-tps-09">Semi-supervised learning with TabNet</a><progress aria-hidden="true" value="21" max="150"></progress><span class="votes">21</span></li>
+          <li data-topic="Language"><a href="https://www.kaggle.com/code/ninamaamary/medqa-eda-embeddings">MedQA data exploration and embeddings</a><progress aria-hidden="true" value="21" max="150"></progress><span class="votes">21</span></li>
+          <li data-topic="Machine learning"><a href="https://www.kaggle.com/code/ninamaamary/linear-regression-arabic">Linear regression · Arabic tutorial</a><progress aria-hidden="true" value="20" max="150"></progress><span class="votes">20</span></li>
+          <li data-topic="Language"><a href="https://www.kaggle.com/code/ninamaamary/answering-medqa-questions-with-rag">Answering MedQA questions with RAG</a><progress aria-hidden="true" value="18" max="150"></progress><span class="votes">18</span></li>
+          <li data-topic="Language"><a href="https://www.kaggle.com/code/ninamaamary/chat-with-hospital-db">Chat with a hospital database</a><progress aria-hidden="true" value="13" max="150"></progress><span class="votes">13</span></li></ol>
         <div class="list-foot" hidden>
           <button id="show-all" aria-expanded="false" aria-controls="notebooks">View all notebooks</button>
           <span id="count" aria-live="polite"></span>
         </div>
-        <p class="caption" id="kaggle-updated"></p>
+        <p class="caption" id="kaggle-updated">Kaggle profile statistics from December 2026.</p>
       </section>
 
       <!-- Selected projects -->
@@ -198,7 +227,10 @@
           <h2>Selected projects</h2>
           <a href="https://github.com/NinaM31?tab=repositories">All repositories</a>
         </div>
-        <div class="projects" id="projects-list"></div>
+        <div class="projects" id="projects-list"><article class="project"><img class="project-art" src="./art/aneer.svg" alt="" loading="lazy"><div class="eyebrow">2025–2026</div><h3><a href="https://github.com/NinaM31/Awesome-Arabic-NLP-ANERR">ANERR · Arabic NLP resources</a></h3><p>I built ANERR to make Arabic NLP research easier to navigate. It brings together 250+ papers, datasets, benchmarks, and tools, organized by research task to help researchers explore existing methods, compare resources, and identify relevant work.</p></article>
+        <article class="project"><img class="project-art" src="./art/deeplearning-frompaper.svg" alt="" loading="lazy"><div class="eyebrow">2021–2022</div><h3><a href="https://github.com/NinaM31/DeepLearning-FromPaper">DeepLearning-FromPaper</a></h3><p>I started this project in 2021 to understand deep learning beyond the theory. I studied research papers and implemented their methods in PyTorch, covering generative adversarial networks, text recognition, Arabic diacritization, and image-to-image translation.</p></article>
+        <article class="project"><img class="project-art" src="./art/snake-ai.svg" alt="" loading="lazy"><div class="eyebrow">2021</div><h3><a href="https://github.com/NinaM31/Snake-ai">Snake AI</a></h3><p>I built a Snake game to compare classical search algorithms with a neural network trained using a genetic algorithm. By evaluating A*, BFS, DFS, and the genetic approach under identical food-placement sequences, I examined how different strategies behave under the same conditions.</p></article>
+        <article class="project"><img class="project-art" src="./art/arabic-ocr.svg" alt="" loading="lazy"><div class="eyebrow">2021</div><h3><a href="https://github.com/NinaM31/Tutorial-TextRecognitionDataGenerator">Arabic OCR training data</a></h3><p>A tutorial on generating synthetic images of Arabic text for optical character recognition.</p></article></div>
       </section>
 
       <!-- Open source contributions -->
@@ -207,16 +239,10 @@
           <h2>Open source contributions</h2>
           <span class="date">Merged contributions</span>
         </div>
-        <div id="open-source-list"></div>
+        <div id="open-source-list"><article class="merge"><i data-lucide="git-merge" class="icon" aria-hidden="true"></i><div><h3>Machine Learning Models in Arabic</h3><p>Contributed a convolutional neural network for Arabic handwritten digit recognition and machine learning implementation notebooks to an open-source educational repository.</p><div class="links" role="group" aria-label="Machine Learning Models in Arabic"><a href="https://github.com/RiadKatby/machine-learning-models/pull/27">#27</a><a href="https://github.com/RiadKatby/machine-learning-models/pull/26">#26</a></div></div><time datetime="2025-11">Nov 2025</time></article>
+        <article class="merge"><i data-lucide="git-merge" class="icon" aria-hidden="true"></i><div><h3>EasyOCR</h3><p>Resolved Arabic text encoding issues in EasyOCR by introducing explicit UTF-8 handling for training configurations, logging, and custom recognition-model loading. Also corrected a broken link in the training documentation.</p><div class="links" role="group" aria-label="EasyOCR"><a href="https://github.com/JaidedAI/EasyOCR/pull/526">#526</a><a href="https://github.com/JaidedAI/EasyOCR/pull/511">#511</a></div></div><time datetime="2021-08">Aug 2021</time></article>
+        <article class="merge"><i data-lucide="git-merge" class="icon" aria-hidden="true"></i><div><h3>Udacity · Deep Learning with PyTorch</h3><p>Fixed a notebook syntax issue in Udacity&#x27;s PyTorch deep learning exercises, improving the reliability of the learning materials.</p><div class="links" role="group" aria-label="Udacity · Deep Learning with PyTorch"><a href="https://github.com/udacity/deep-learning-v2-pytorch/pull/323">#323</a></div></div><time datetime="2021-06">Jun 2021</time></article></div>
       </section>
-
-      <!-- Writing -->
-      <!-- <section id="writing">
-        <div class="section-head">
-          <h2>Writing</h2>
-        </div>
-        <div id="writing-list"></div>
-      </section> -->
     </main>
     <footer>
       <div class="foot-main">

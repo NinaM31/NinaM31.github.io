@@ -1,4 +1,3 @@
-
 async function loadData(filename) {
   const response = await fetch(`./data/${filename}`);
 
@@ -13,7 +12,6 @@ async function loadData(filename) {
 const trophyIcon = '<i class="bi bi-trophy-fill competition-trophy" aria-hidden="true"></i>';
 
 // Research
-
 async function renderResearch() {
   const papers = await loadData("research.json");
 
@@ -35,7 +33,6 @@ async function renderResearch() {
 }
 
 // Research competitions
-
 async function renderCompetitions() {
   const competitions = await loadData("competitions.json");
 //   competitions.sort((a, b) => b.date.localeCompare(a.date));
@@ -61,7 +58,6 @@ async function renderCompetitions() {
 }
 
 // Selected projects
-
 async function renderProjects() {
   const projects = await loadData("projects.json");
 
@@ -79,7 +75,6 @@ async function renderProjects() {
 }
 
 // Profile
-
 async function renderProfile() {
   const profile = await loadData("profile.json");
 
@@ -99,7 +94,6 @@ async function renderProfile() {
 }
 
 // Open source contributions
-
 async function renderOpenSource() {
   const contributions = await loadData("open-source.json");
   contributions.sort((a, b) => b.date.localeCompare(a.date));
@@ -125,7 +119,6 @@ async function renderOpenSource() {
 }
 
 // Writing
-
 async function renderWriting() {
   const articles = await loadData("writing.json");
   articles.sort((a, b) => b.date.localeCompare(a.date));
@@ -147,7 +140,6 @@ async function renderWriting() {
 }
 
 // Academic service
-
 async function renderService() {
   const service = await loadData("service.json");
   service.sort((a, b) => b.date.localeCompare(a.date));
@@ -170,8 +162,11 @@ async function renderService() {
 }
 
 // Initialize portfolio
-
 async function initPortfolio() {
+  if (document.documentElement.dataset.contentRendered === "static") {
+    if (typeof lucide !== "undefined") lucide.createIcons();
+    return;
+  }
   const sections = [
     ["Research", renderResearch],
     ["Competitions", renderCompetitions],

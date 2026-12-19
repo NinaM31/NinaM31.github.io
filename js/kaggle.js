@@ -145,7 +145,9 @@ function setupNotebookFilters() {
 
 async function initKaggle() {
   try {
-    await renderKaggle();
+    if (document.documentElement.dataset.contentRendered !== "static") {
+      await renderKaggle();
+    }
     setupNotebookFilters();
   } catch (error) {
     console.error("Kaggle section failed:", error);

@@ -1,17 +1,4 @@
-
 [
-  {
-    "title": "Nina at Name That LLM",
-    "meta": "Kaggle · In progress",
-    "date": "2027-01-13",
-    "description": "Participating in a language model attribution challenge involving 18 candidate LLMs. The task investigates whether linguistic and stylistic patterns in generated text can reveal the underlying model, even when different models produce similar responses.",
-    "links": [
-      {
-        "label": "Leaderboard",
-        "url": "https://www.kaggle.com/competitions/name-that-llm/leaderboard"
-      }
-    ]
-  },
   {
     "title": "KSU-MLLM at TREC Million LLMs",
     "meta": "NIST · TREC 2026",
